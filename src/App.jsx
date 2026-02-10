@@ -1,24 +1,40 @@
 import React from "react";
 import ProductDetail from "./ProductDetail.jsx";
 import Majeur from "./Majeur.jsx";
-
-
-function App() {
+import ProductList from "./ProductList.jsx";
+function App({ products }) {
   return (
     <div>
-      <h1>Hello Wissal</h1>
-      <Majeur age={24} />
-      <ProductDetail
-        nom="Chocolat"
-        prix={5}
-        description="du bon chocolat noir"
-        quantite={5}
-      />
+      <h1>Liste des produits</h1>
+      <ProductList products={products} />
     </div>
   );
 }
 
 export default App;
+
+
+
+
+
+// function App() {
+//   return (
+//     <div>
+//       <h1>Hello Wissal</h1>
+//       <Majeur age={24} />
+//       <ProductDetail
+//         nom="Chocolat"
+//         prix={5}
+//         description="du bon chocolat noir"
+//         quantite={5}
+//       />
+//     </div>
+//   );
+// }
+
+// export default App;
+
+
 
 // export default App;
 
